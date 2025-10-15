@@ -1,0 +1,67 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff8e7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .quiz-container {
+    background: #ffffff;
+    width: 400px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  h1 {
+    color: #e67e22;
+    margin-bottom: 15px;
+  }
+  
+  .question {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .options button {
+    display: block;
+    width: 100%;
+    background: #f9e0ae;
+    border: none;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .options button:hover {
+    background: #f0c674;
+  }
+  
+  #next-btn {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    display: none;
+  }
+  
+  #next-btn:hover {
+    background: #cf6f16;
+  }
+  
+  .result {
+    font-size: 18px;
+    color: #2c3e50;
+    font-weight: 600;
+  }
+  
